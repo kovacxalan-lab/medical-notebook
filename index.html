@@ -201,10 +201,10 @@ label .field{margin-top:6px;font:14px Geist,sans-serif;letter-spacing:0;text-tra
 .timer-controls .primary{min-width:150px;min-height:48px;font-size:15px}
 .timer-card{position:relative;overflow:hidden}.timer-card>*{position:relative;z-index:1}
 .timer-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;width:100%}.timer-top .seg{flex:0 0 auto}.timer-toggles{display:flex;gap:8px}.timer-top .iconbtn{width:44px;height:44px;background:var(--soft);color:var(--ink2)}
-.timer-card>.timer-tide{position:absolute;z-index:0;left:0;right:0;bottom:0;background:color-mix(in srgb,var(--accent) 15%,transparent);transition:height 1s linear;pointer-events:none}
-.timer-tide i{position:absolute;left:0;top:-13px;width:200%;height:14px;background:radial-gradient(60px 14px at 50px 14px,color-mix(in srgb,var(--accent) 15%,transparent) 98%,transparent) 0 0/100px 14px repeat-x;animation:tide 9s linear infinite;opacity:.9}
+.timer-card>.timer-tide{position:absolute;z-index:0;left:0;right:0;bottom:0;background:color-mix(in srgb,var(--accent) 15%,transparent);transition:height 1.2s linear;pointer-events:none}
+.timer-tide i{position:absolute;left:0;top:-16px;width:calc(100% + 400px);height:16px;background:inherit;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='16' viewBox='0 0 400 16'%3E%3Cpath d='M0 16V8C50 1 150 1 200 8s150 7 200 0v8z'/%3E%3C/svg%3E") 0 0/400px 16px repeat-x;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='16' viewBox='0 0 400 16'%3E%3Cpath d='M0 16V8C50 1 150 1 200 8s150 7 200 0v8z'/%3E%3C/svg%3E") 0 0/400px 16px repeat-x;animation:tide 16s linear infinite;will-change:transform}
 .timer-tide.still i{animation-play-state:paused}.timer-tide.full i{display:none}
-@keyframes tide{to{transform:translateX(-100px)}}
+@keyframes tide{to{transform:translateX(-400px)}}
 .timer-calm{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-height:112px;min-width:220px;margin-top:6px;border-radius:16px;padding:8px 16px}
 .timer-calm .word{font-size:30px;font-weight:600;letter-spacing:-.02em;display:flex;align-items:center;gap:10px}
 .timer-calm .word .ico svg{width:30px;height:30px}
