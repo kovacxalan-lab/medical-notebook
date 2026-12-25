@@ -1,0 +1,11 @@
+<svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+<g transform="rotate(-9 40 40)">
+<path d="M11 12Q11 6 18 6H68V72H18Q11 72 11 65Z" fill="#522731"/>
+<path d="M18 60H66V70H18Q9 65 18 60" fill="#f3e7d2"/>
+<path d="M18 63H65M18 66H65" stroke="#cebda5"/>
+<path d="M12 63V11Q12 5 19 5H68V59H19Q14 59 12 63" fill="#87434a"/>
+<path d="M19 6V58" stroke="#612b34" stroke-width="2"/>
+<path d="M14 8V58M24 10H63V54H24Z" fill="none" stroke="#dab584" stroke-width="1"/>
+<path d="M40 22H47V29H54V36H47V43H40V36H33V29H40Z" fill="#ffedcf"/>
+<path d="M51 64v14l4-3 4 3V64" fill="#405949"/>
+</g></svg>
